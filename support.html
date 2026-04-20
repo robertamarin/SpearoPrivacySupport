@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Spearo</title>
+  <meta name="description" content="Get help with Spearo — California spearfishing conditions app. FAQs, troubleshooting, and direct contact." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="dot"></span>
+    SPEARO
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="support.html" class="active">Support</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" style="padding-bottom: 3rem;">
+  <div class="hero-bg"></div>
+  <span class="hero-kicker">Help Center</span>
+  <h1 style="font-size: clamp(2rem, 5vw, 3.2rem);">Support</h1>
+  <p>Find answers to common questions or reach out directly. We're here to help.</p>
+</div>
+
+<!-- FAQ -->
+<section>
+  <p class="section-kicker">FAQ</p>
+  <h2 class="section-title">Frequently Asked Questions</h2>
+
+  <div class="faq-list">
+
+    <div class="faq-item">
+      <p class="faq-q">What data sources does Spearo use?</p>
+      <p class="faq-a">Spearo pulls live data from NOAA NDBC wave buoys, NOAA CO-OPS tide stations, CDIP spectral buoys, National Weather Service gridpoint forecasts, ERDDAP sea surface temperature models, and SCCOOS CalHABMAP pier chlorophyll samplers. Each of the 43 sites is pinned to its nearest real sensor.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">How is the dive score calculated?</p>
+      <p class="faq-a">The dive score (0–100) combines swell height, swell period, wind speed and direction, estimated water visibility, sea surface temperature, and tidal stage. It's tuned specifically for underwater spearfishing conditions — not surf conditions. A score of 80+ is Epic, 65–79 is Good, 45–64 is Fair, 25–44 is Poor, and below 25 is Blown Out.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">How often is data updated?</p>
+      <p class="faq-a">Conditions refresh when you open the app and on demand using the refresh button. Underlying data sources (buoys, tide stations, NWS) update on their own schedules — typically every 30–60 minutes for buoys and hourly for forecasts.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Why does a site show no data or a dash?</p>
+      <p class="faq-a">A dash (—) means the nearest sensor isn't reporting. This can happen during buoy maintenance, network outages at NOAA, or if the sensor is offline. Try refreshing the app. If the issue persists for more than a day, the sensor may be temporarily out of service — check <a href="https://www.ndbc.noaa.gov" target="_blank" rel="noopener">ndbc.noaa.gov</a> for buoy status.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">How does species probability work?</p>
+      <p class="faq-a">Species probability estimates are based on the current water temperature, time of year (seasonal peaks), site structure, and depth range — cross-referenced against known habitat preferences for each target species. It's an estimate, not a guarantee. Always check local reports and your own knowledge of the site.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Are the fishing regulations up to date?</p>
+      <p class="faq-a">Regulations in Spearo are sourced from the California Department of Fish and Wildlife (CDFW) and updated with each app release. Season dates, bag limits, and size limits are computed against today's date in real time. However, always verify current regulations at <a href="https://wildlife.ca.gov/Fishing/Ocean/Regulations" target="_blank" rel="noopener">wildlife.ca.gov</a> before diving — regulations can change between app updates.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Why doesn't my location show the nearest site?</p>
+      <p class="faq-a">Spearo needs location permission to find your nearest site. Go to Settings → Privacy &amp; Security → Location Services → Spearo and make sure it's set to "While Using the App" or "Always." If you're outside California, the nearest site will be calculated from the boundary of the coast.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">How do I save a site to my favorites?</p>
+      <p class="faq-a">Tap the star icon on any site detail page to save it. Your saved sites appear in the Saved tab at the bottom of the app so you can check your regular spots quickly.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">The cameras aren't loading — what do I do?</p>
+      <p class="faq-a">Live camera feeds are hosted by third parties (Surfline, UCSD, Monterey Bay Aquarium, etc.). If a feed isn't loading, the camera may be temporarily offline or the provider's server may be busy. Spearo links directly to the original source — try opening it in Safari if the in-app viewer doesn't load.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">Will Spearo be available on Android?</p>
+      <p class="faq-a">Spearo is currently iOS only. There's no Android version planned at this time, but feel free to reach out and let us know — user interest helps shape what gets built next.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">How do I report a bug or request a feature?</p>
+      <p class="faq-a">Email us at <a href="mailto:robbyamarin@gmail.com">robbyamarin@gmail.com</a> with a description of the issue, your iPhone model, and iOS version. For bug reports, screenshots or screen recordings are extremely helpful.</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section>
+  <p class="section-kicker">Contact</p>
+  <h2 class="section-title">Get in Touch</h2>
+  <p class="section-sub">Can't find what you're looking for? Reach out directly and we'll get back to you as soon as possible.</p>
+
+  <div class="contact-box">
+    <h3>Email Support</h3>
+    <p>For bug reports, feature requests, regulation corrections, or any other questions about Spearo — email us directly. Please include your iOS version and iPhone model if reporting a technical issue.</p>
+    <a href="mailto:robbyamarin@gmail.com" class="email-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      robbyamarin@gmail.com
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div>© 2025 Spearo. All rights reserved.</div>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="mailto:robbyamarin@gmail.com">Contact</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>
